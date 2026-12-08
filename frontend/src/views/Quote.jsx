@@ -66,7 +66,7 @@ export default function GetQuote() {
 
       const response = await fetch(
 
-        "https://uk-yuwin.onrender.com/inquiries",
+        "https://uk-yuwin-2026.onrender.com/inquiries",
 
         {
 

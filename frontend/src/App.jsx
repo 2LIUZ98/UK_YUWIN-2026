@@ -7,6 +7,7 @@ import About from "./views/About";
 import DayTours from "./views/Day";
 import GetQuote from "./views/Quote"; // ✅ NEW
 
+
 export default function App() {
   return (
     <Routes>
