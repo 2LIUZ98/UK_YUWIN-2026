@@ -54,6 +54,9 @@ ${inquiry.Travel_Time}
 Passengers:
 ${inquiry.Passenger_Count}
 
+WeChat ID:
+${inquiry.Contact_Wechat || "Not provided"}
+
 Phone:
 ${inquiry.Contact_Phone}
 
