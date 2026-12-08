@@ -122,7 +122,7 @@ export default function Header({
 
         </div>
       </nav>
-
+npm uninstall better-sqlite3
       {/* ================= MOBILE HEADER ================= */}
       <header className="md:hidden bg-slate-900 text-white px-4 py-3 flex items-center justify-between border-b border-slate-800 sticky top-0 z-50">
 
